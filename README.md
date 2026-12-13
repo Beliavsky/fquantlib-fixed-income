@@ -3,9 +3,10 @@
 qf-fixedincome is a native Fortran library for valuing bonds, interest-rate
 derivatives, and credit instruments. It provides tools to construct yield
 and credit curves from market quotes, calibrate interest-rate models, and
-measure how prices change with yields, spreads, and market scenarios.
+measure how prices change with yields, spreads, and market scenarios. An
+OpenAI dot wrote the code.
 
-The project brings selected QuantLib functionality to Fortran, with
+The project brings selected [QuantLib](https://github.com/lballabio/quantlib) functionality to Fortran, with
 documented numerical methods, example programs, and reference comparisons.
 It is a numerical library rather than an API-compatible port of QuantLib.
 It builds with the Fortran Package Manager (FPM) and uses the companion
