@@ -1,0 +1,9 @@
+{
+  "data": "synthetic held-out coupon bonds",
+  "training_instruments": 10,
+  "held_out_maturities": 6,
+  "held_out_quotes": 30,
+  "quantlib_version": "1.44",
+  "maximum_absolute_decimal_spread_difference_vs_quantlib": 1.9e-14,
+  "maximum_absolute_dirty_price_difference_per_100": 3.27e-13
+}

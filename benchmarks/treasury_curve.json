@@ -1,0 +1,8 @@
+{
+  "data": "three synthetic curves",
+  "quantlib_version": "1.44",
+  "quote_repricings": 30,
+  "discount_and_zero_query_dates": 60,
+  "maximum_abs_dirty_reprice_error_per_100": 5.685e-14,
+  "maximum_abs_discount_factor_difference_vs_quantlib": 1.05e-14
+}

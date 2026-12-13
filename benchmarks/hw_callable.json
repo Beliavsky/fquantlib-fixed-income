@@ -1,0 +1,7 @@
+{
+  "classification": "targeted QuantLib HullWhite callable-bond tree adaptation",
+  "quantlib_matched_grid_cases": 96,
+  "max_abs_price_error_versus_quantlib_per_100_face": 1.14e-13,
+  "max_abs_straight_bond_discount_benchmark_error": 1.57e-13,
+  "max_abs_initial_curve_fit_error": 2.0e-15
+}

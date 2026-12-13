@@ -1,0 +1,7 @@
+{
+  "classification": "targeted QuantLib HullWhite model port",
+  "quantlib_immediate_delivery_cases": 486,
+  "independent_quadrature_and_limit_cases": 984,
+  "max_abs_price_error_versus_quantlib_per_unit_face": 2.78e-16,
+  "max_abs_price_error_versus_independent_quadrature_per_unit_face": 2.23e-16
+}

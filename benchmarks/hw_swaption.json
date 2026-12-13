@@ -1,0 +1,6 @@
+{
+  "classification": "targeted QuantLib Jamshidian swaption port",
+  "comparisons": 288,
+  "maximum_QuantLib_price_difference_per_100_face": 8.16e-7,
+  "maximum_independent_integration_difference_per_100_face": 1.71e-13
+}

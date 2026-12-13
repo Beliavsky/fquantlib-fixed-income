@@ -1,0 +1,10 @@
+{
+  "targeted_port": "QuantLib 1.44 regular fixed-rate bond pricing, cash flows and yield risk",
+  "extension": "Treasury auction fractional-period discounting",
+  "quantlib_rows": 160,
+  "quantlib_max_price_error_per_100": 6.83e-13,
+  "quantlib_max_yield_error": 2.80e-13,
+  "mpmath_auction_rows": 160,
+  "published_auction_examples": 2,
+  "published_examples_match_six_decimal_rounding": true
+}
