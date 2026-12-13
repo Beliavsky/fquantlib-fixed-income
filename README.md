@@ -1,4 +1,4 @@
-# qf-fixedincome 0.258.0
+# qf-fixedincome
 
 qf-fixedincome is a native Fortran library for valuing bonds, interest-rate
 derivatives, and credit instruments. It provides tools to construct yield
