@@ -10,7 +10,7 @@ The project brings selected [QuantLib](https://github.com/lballabio/quantlib) fu
 documented numerical methods, example programs, and reference comparisons.
 It is a numerical library rather than an API-compatible port of QuantLib.
 It builds with the Fortran Package Manager (FPM) and uses the companion
-`[qf-equity](https://github.com/Beliavsky/fquantlib-equity)` package for shared dates, numerical solvers, and pricing primitives.
+[`qf-equity`](https://github.com/Beliavsky/fquantlib-equity) package for shared dates, numerical solvers, and pricing primitives.
 
 ## Features and guides
 
