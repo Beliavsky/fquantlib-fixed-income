@@ -1,7 +1,20 @@
 # qf-fixedincome 0.258.0
 
-[Core QuantLib coverage and limits](docs/CORE_QUANTLIB_PORTS.md)
-This optional FPM package contains:
+qf-fixedincome is a native Fortran library for valuing bonds, interest-rate
+derivatives, and credit instruments. It provides tools to construct yield
+and credit curves from market quotes, calibrate interest-rate models, and
+measure how prices change with yields, spreads, and market scenarios.
+
+The project brings selected QuantLib functionality to Fortran, with
+documented numerical methods, example programs, and reference comparisons.
+It is a numerical library rather than an API-compatible port of QuantLib.
+It builds with the Fortran Package Manager (FPM) and uses the companion
+`qf-equity` package for shared dates, numerical solvers, and pricing primitives.
+
+## Features and guides
+
+See [Core QuantLib coverage and limits](docs/CORE_QUANTLIB_PORTS.md) for the
+scope of the implemented ports. Detailed guides cover:
 
 - [Regular Treasury bond pricing and yield risk](docs/TREASURY_BONDS.md)
 - [Treasury discount curve bootstrap](docs/TREASURY_CURVE.md)
